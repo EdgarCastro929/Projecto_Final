@@ -141,14 +141,46 @@ main{
     }
 
     article#skills{
-      
-    }
-    article#formacao{
+      #skill-container{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
 
-    }
-    article#projetos{
-      
+        .info{
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+
+          span.nome{
+            font-weight: bold;
+            color: var(--texto);
+          }
+          span.porcent{
+            font-weight: bold;
+            color: var(--destaque);
+          }
+        }
+        div.barra{
+          width: 100%;
+          height: 8px;
+          background-color: var(--fundo-principal);
+          border-radius: 4px;
+
+          .progresso{
+            background-color: var(--destaque-inverso);
+            height: 100%;
+            border-radius: 4px;
+          }
+        }
+      }
     }
   }
 
+}
+
+@media screen and (min-width:768px){
+  article#skills > #skill-container {
+    grid-template-columns: auto auto;
+    background-color: #849db9;
+  }
 }
