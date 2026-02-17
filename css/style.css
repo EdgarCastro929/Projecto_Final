@@ -139,17 +139,22 @@ main{
         }
       }
     }
-
-    article#skills{
-      #skill-container{
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 30px;
-
-        .info{
-          display: flex;
+    article#skills > #skill-container{
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+    #skill-container > .info{
+      display: flex;
           justify-content: space-between;
           align-items: center;
+    }
+    article#skills{
+      #skill-container{
+        
+
+        .info{
+          
 
           span.nome{
             font-weight: bold;
@@ -178,9 +183,3 @@ main{
 
 }
 
-@media screen and (min-width:768px){
-  article#skills > #skill-container {
-    grid-template-columns: auto auto;
-    background-color: #849db9;
-  }
-}
